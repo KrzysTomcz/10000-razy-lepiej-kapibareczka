@@ -8,6 +8,11 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 8.2.1
+
+- **Zaokrąglenie rogów działa**: suwak w zakładce Styl zmienia teraz też drewniane okna, przyciski, kafelki, klawisze i kartki HUD-u. 0 to ostre rogi, 10 najbardziej okrągłe.
+- **Kapibary na telefonie**: siedzą w stawie, śpią na trawie i spacerują w nagłówkach okien także przy włączonej opcji „Mniej efektów”.
+
 ## Co nowego w 8.2.0
 
 - **Zakładki ożyły**: po kliknięciu zakładki kafelki wyskakują po kolei, suwaki napełniają się od zera, a mandarynki wturlują się w przełączniki. Tak samo w ustawieniach modułów i w opcjach gry. Zaznaczenie przejeżdża z zakładki na zakładkę razem z mandarynką i staje na tej, którą klikniesz.
