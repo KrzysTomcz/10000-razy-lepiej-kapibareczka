@@ -8,6 +8,12 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 8.3.1
+
+- **Napisy pasują do przycisków**: zamiast białych są w kolorze jasnego drewna z ciemnym brzegiem, jak wycięte w desce. Na pomarańczowych przyciskach są ciemne, jak wypalone. Kolor zmienia się razem z motywem.
+- **Do wyboru** w menu moda, zakładka Styl, „Napisy na przyciskach”: jasne drewno, wypalone (jasne przyciski i ciemne litery) albo białe.
+- **Długie słowa w opcjach gry** nie są już przecinane w połowie, tylko trochę mniejsze.
+
 ## Co nowego w 8.3.0
 
 - **Jedzenie 3D**: 41 potraw to teraz prawdziwe, rzeźbione modele: jabłka, steki, kurczak, ryby, ciasto, zupy w drewnianych miskach, butelka miodu i reszta. Tak samo wyglądają w ekwipunku, w ręce, na ziemi i w ramce.

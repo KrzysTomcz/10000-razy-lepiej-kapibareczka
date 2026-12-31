@@ -1,10 +1,10 @@
 {
-  "version": "8.3.0",
-  "sha256": "48e290ebdb87022a930ab9d604fc7ef6ee4e1fae1414ec8627c55f6e879cc693",
-  "size": 21535875,
+  "version": "8.3.1",
+  "sha256": "5d21633278763618d51e9f78cde0b0348b9b8f9282de3771ed17fd2be1d3858e",
+  "size": 21583876,
   "changes": [
-    "Jedzenie 3D: 41 rzeźbionych potraw",
-    "Tak samo w ręce, na ziemi i w ekwipunku",
-    "Można je wyłączyć w Teksturach 64×64"
+    "Napisy na przyciskach w kolorze drewna",
+    "Do wyboru: jasne drewno, wypalone, białe",
+    "Zmienisz to w zakładce Styl"
   ]
 }
