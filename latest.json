@@ -1,9 +1,10 @@
 {
-  "version": "8.2.1",
-  "sha256": "8eaa5aa6af0b1e5039f04ee4c53ed070b5dc8bd923e2efd2979e67340830d915",
-  "size": 19932669,
+  "version": "8.3.0",
+  "sha256": "48e290ebdb87022a930ab9d604fc7ef6ee4e1fae1414ec8627c55f6e879cc693",
+  "size": 21535875,
   "changes": [
-    "Suwak zaokrąglenia rogów znowu działa",
-    "Kapibary w stawie także na telefonie"
+    "Jedzenie 3D: 41 rzeźbionych potraw",
+    "Tak samo w ręce, na ziemi i w ekwipunku",
+    "Można je wyłączyć w Teksturach 64×64"
   ]
 }

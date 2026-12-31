@@ -8,6 +8,12 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 8.3.0
+
+- **Jedzenie 3D**: 41 potraw to teraz prawdziwe, rzeźbione modele: jabłka, steki, kurczak, ryby, ciasto, zupy w drewnianych miskach, butelka miodu i reszta. Tak samo wyglądają w ekwipunku, w ręce, na ziemi i w ramce.
+- **Paczki tekstur**: jeśli Twoja paczka albo serwer ma własny obrazek potrawy, zostaje ten z paczki.
+- **Wyłącznik**: menu moda, Tekstury 64×64, „Jedzenie 3D (41 potraw)”.
+
 ## Co nowego w 8.2.1
 
 - **Zaokrąglenie rogów działa**: suwak w zakładce Styl zmienia teraz też drewniane okna, przyciski, kafelki, klawisze i kartki HUD-u. 0 to ostre rogi, 10 najbardziej okrągłe.
