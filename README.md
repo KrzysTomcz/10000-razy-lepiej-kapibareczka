@@ -8,6 +8,12 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 8.1.0
+
+- **Kapibara, która chodzi za Tobą**, jest teraz z malowanych pikseli, w tym samym stylu co reszta moda. Mruga, siada i oddycha we śnie.
+- **Nowa kapibara w oknach**: przy ikonie serwera podczas łączenia, na HUD-zie, w menu głównym, w Capisynie i w okienku aktualizacji.
+- **Skórki i czapki od nowa**: zwykła, śnieżna, neonowa, złota i tęczowa kapibara, do tego kwiatek, kapelusz i korona.
+
 ## Co nowego w 8.0.0
 
 - **Dolina kapibar**: malowane, żywe tło w menu głównym, przy ładowaniu gry i przy łączeniu z serwerem. Wygląd zależy od pory dnia na Twoim zegarze.
