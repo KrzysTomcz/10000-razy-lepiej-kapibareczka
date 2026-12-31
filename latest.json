@@ -1,0 +1,12 @@
+{
+  "version": "7.0.0",
+  "sha256": "7a988fa40af165ac789a02d80a17019f0b974ef4fb04d98355a21c5f733bedc9",
+  "size": 16253549,
+  "changes": [
+    "Tekstury 64x64 zamiast 16x16",
+    "Własny dolny pasek",
+    "Okna wyglądają jak bloki z góry",
+    "Kapibara pracuje przy craftingu, kowadle, piecu i innych blokach",
+    "Zrobione rzeczy są krzywe i każda jest inna"
+  ]
+}
