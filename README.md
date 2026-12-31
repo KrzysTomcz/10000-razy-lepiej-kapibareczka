@@ -8,13 +8,13 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
-## Co nowego w 7.0.0
+## Co nowego w 8.0.0
 
-- **Tekstury 64×64**: ostre pixele i więcej szczegółów; stół rzemieślniczy, piec i stół kowalski są namalowane od nowa.
-- **Własny dolny pasek**: drewniane sloty, zdrowie, jedzenie i poziom.
-- **Okna jak bloki z góry**: crafting, kowadło, piec, stół do ulepszeń i reszta.
-- **Kapibara przy pracy**: robi dokładnie to, co włożysz do bloku. Znika podczas walki.
-- **Ręczna robota**: zrobione rzeczy są krzywe, połatane i za każdym razem inne.
+- **Dolina kapibar**: malowane, żywe tło w menu głównym, przy ładowaniu gry i przy łączeniu z serwerem. Wygląd zależy od pory dnia na Twoim zegarze.
+- **Bloki malowane ręcznie**: prawie 150 tekstur 64×64: warsztaty, skrzynie, drewno, kamień, rudy, trawa.
+- **Warsztaty kapibary**: kapibara i jej pracownie przy craftingu, kowadle, piecu i innych blokach są namalowane od nowa.
+- **Jeden styl**: HUD, pasek na dole, menu moda, lista serwerów i opcje gry są z drewna i mają malowane ikony.
+- **Klimat w świecie**: świetliki w nocy, płatki i liście w dzień, iskry na śniegu. Chowają się podczas walki.
 
 Każdą z tych rzeczy można wyłączyć w menu moda.
 

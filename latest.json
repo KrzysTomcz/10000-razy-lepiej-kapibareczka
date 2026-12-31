@@ -1,12 +1,12 @@
 {
-  "version": "7.0.0",
-  "sha256": "7a988fa40af165ac789a02d80a17019f0b974ef4fb04d98355a21c5f733bedc9",
-  "size": 16253549,
+  "version": "8.0.0",
+  "sha256": "9ed7fc770f94f09a2aa6d50bb94f899e666c0a28cf916fa19cdce7d00ee5356d",
+  "size": 18138357,
   "changes": [
-    "Tekstury 64x64 zamiast 16x16",
-    "Własny dolny pasek",
-    "Okna wyglądają jak bloki z góry",
-    "Kapibara pracuje przy craftingu, kowadle, piecu i innych blokach",
-    "Zrobione rzeczy są krzywe i każda jest inna"
+    "Dolina kapibar: malowane, żywe tło menu, ładowania i łączenia",
+    "Prawie 150 bloków namalowanych ręcznie w 64x64, także skrzynie",
+    "Kapibara i jej warsztaty namalowane od nowa",
+    "HUD, menu moda i opcje w jednym drewnianym stylu",
+    "Świetliki w nocy, płatki i liście w dzień"
   ]
 }
