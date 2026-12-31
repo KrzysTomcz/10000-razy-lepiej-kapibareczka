@@ -8,6 +8,14 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 8.2.0
+
+- **Zakładki ożyły**: po kliknięciu zakładki kafelki wyskakują po kolei, suwaki napełniają się od zera, a mandarynki wturlują się w przełączniki. Tak samo w ustawieniach modułów i w opcjach gry. Zaznaczenie przejeżdża z zakładki na zakładkę razem z mandarynką i staje na tej, którą klikniesz.
+- **Nowe logo CAPY CRAFT** w stylu doliny: drewniane bloki z trawą i litery z liści z mandarynkami. W literze C siedzi Twoja kapibara. Przy starcie gry litery spadają z nieba.
+- **Przejścia między oknami**: kapibara biegnie przez ekran i ciągnie nowe okno na linie, kartka przewraca się do ustawień, a menu moda rozsypuje się na klocki.
+- **Ekwipunek i skrzynie** wyskakują sprężyście. W czasie gry i przy klikaniu w menu serwera nic nie zasłania widoku.
+- **Do wyboru** w menu moda (Moduły, Wizualne, Animacje gry): każdą animację można wyłączyć albo zmienić jej czas.
+
 ## Co nowego w 8.1.0
 
 - **Kapibara, która chodzi za Tobą**, jest teraz z malowanych pikseli, w tym samym stylu co reszta moda. Mruga, siada i oddycha we śnie.

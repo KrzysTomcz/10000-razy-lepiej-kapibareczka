@@ -1,11 +1,11 @@
 {
-  "version": "8.1.0",
-  "sha256": "e2811d366a571ace3528547bf1dc7bae39620b5b4769bb0409cf7cf877d028aa",
-  "size": 19179406,
+  "version": "8.2.0",
+  "sha256": "014a0e42317ee4221b0d278311f5c712f63be591b183837f649e585f76a56e28",
+  "size": 19699059,
   "changes": [
-    "Kapibara, która chodzi za Tobą, jest malowana",
-    "Nowa kapibara przy ikonie serwera i na HUD-zie",
-    "Skórki i czapki kapibary namalowane od nowa",
-    "Mruga, oddycha we śnie i ładniej siada"
+    "Suwaki i kafelki pojawiają się z animacją",
+    "Zaznaczenie przejeżdża na klikniętą zakładkę",
+    "Nowe malowane logo CAPY CRAFT z kapibarą",
+    "Animowane przejścia między oknami"
   ]
 }
