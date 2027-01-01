@@ -1,11 +1,11 @@
 {
-  "version": "9.3.0",
-  "sha256": "88eb2d5a759ffff78eeed1fdb9952cac8dced5277ffc772faa092b772d3980ca",
-  "size": 44139043,
+  "version": "9.5.0",
+  "sha256": "e60cfed45fea38c31267825bc48f3554e607f1c74274bad69a7056b357ef89eb",
+  "size": 46003923,
   "changes": [
-    "Własna mapa pod klawiszem M",
-    "Minimapa okrągła i kwadratowa",
-    "Waypointy dodawane kliknięciem na mapie",
-    "Osobne mapy świata, Netheru i Kresu"
+    "22 nowe akcesoria w skrzynkach, razem 41",
+    "8 nowych emotek, razem 24",
+    "HUD robi miejsce minimapie Xaero",
+    "Kapibara schodzi z drogi napisom nad paskiem"
   ]
 }

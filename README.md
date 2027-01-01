@@ -8,6 +8,15 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.5.0
+
+- **22 nowe akcesoria w skrzynkach** (razem 41): skrzydła motyla, plecak odrzutowy, aureola, hełm wikinga, kapelusz pirata i czarodzieja, pluszak w plecaku, złoty medal, okulary serduszka i inne. Kapibara ma 4 nowe wyglądy (różowa, kakaowa, panda, kosmiczna) i 4 rzeczy na głowę (kokardka, kaczuszka, czapka zimowa, kapelusz maga).
+- **8 nowych emotek** (razem 24, klawisz R): serduszko, piruet, gwiazda, żonglerka, balonik, ognisko, superbohater i perkusja. Kapibara obok robi to samo.
+- **Obok innych modów**: jeśli masz minimapę Xaero, karty HUD-u ustawiają się pod nią, a nie na niej. Z ImmediatelyFast nic już na siebie nie nachodzi.
+- **Kapibara nad paskiem schodzi z drogi**, kiedy serwer pokazuje tam napis albo gdy zmieniasz przedmiot w ręce.
+- **Magazyn w Capisyno** pokazuje wysokie czapki w całości, a skrzydła i plecaki od tyłu.
+- **Zakładka „Dolina kapibar”** ma czysty obrazek wyspy, bez siatki.
+
 ## Co nowego w 9.3.0
 
 - **Własna mapa**: mod rysuje teren, przez który przechodzisz, w malowanym stylu: korony drzew, głębia wody, piana przy brzegu, cienie gór. Klawisz **M** otwiera dużą mapę na starym papierze.
