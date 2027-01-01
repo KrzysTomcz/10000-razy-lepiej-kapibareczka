@@ -1,11 +1,11 @@
 {
-  "version": "9.1.0",
-  "sha256": "6a52e07cc6dcddbee1b3add20697f5fe479a3e9de3402b2f33201781c4e93bae",
-  "size": 40735049,
+  "version": "9.2.0",
+  "sha256": "c86231c270309b45bfa3433929a0cde539aa410ab03061124d93214d53cca461",
+  "size": 42959327,
   "changes": [
-    "Wszystkie przedmioty w 3D",
-    "Zbroje 3D na postaci, też z trimami",
-    "Kompas i zegar z prawdziwą tarczą",
-    "Butelki, wiadra i miecze lepiej leżą w ręce"
+    "Dolina kapibar jako gra: własna wyspa",
+    "Uprawy, domy, targ i zamówienia",
+    "Kapibary z imionami i nastrojem",
+    "Zadania za kopanie, chodzenie i walkę"
   ]
 }

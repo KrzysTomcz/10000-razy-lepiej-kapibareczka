@@ -8,6 +8,17 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.2.0
+
+- **Dolina kapibar to teraz gra**: masz własną malowaną wyspę. Siejesz, zbierasz plony, stawiasz domy i ozdoby, a kapibary wprowadzają się i chodzą po wyspie. Menu moda, zakładka „Dolina kapibar”.
+- **32 rzeczy do postawienia**: maliny, arbuzy i mandarynki, cztery domy, łaźnia, gorące źródło, młyn z kuchnią, targ, warsztat, fontanna, drzewa, płotki, kwiaty i latarnie. Wyspę powiększysz z 8×8 do 16×16 pól.
+- **Kapibary z charakterem**: każda ma imię, nastrój i ubranie. Możesz je karmić, głaskać i przebierać, a zadowolone same zbierają plony.
+- **Targ i zamówienia**: sprzedajesz plony, dżem, sok i lody, realizujesz zamówienia Lisa Rudolfa i reszty sąsiadów.
+- **Zadania za zwykłą grę**: kopanie, chodzenie, walka z mobami, skakanie. Liczą się same na każdym serwerze i dają Mandarynki oraz punkty doliny.
+- **Uprawy rosną też po wyjściu z gry.** Wszystko działa bez internetu, a serwer nic o dolinie nie wie.
+- **Telefon**: ten sam ekran działa na dotyk (palcem przesuwasz, przyciski + i – przybliżają).
+- **Wyłączniki**: wiadomości w czasie gry, pomoc kapibar, noc na wyspie, dźwięki i zadania na HUD-zie.
+
 ## Co nowego w 9.1.0
 
 - **Wszystkie przedmioty 3D**: miecze, kilofy, łuki, kusze, wiadra, mikstury, sztabki, klejnoty, książki, płyty, łódki, wagoniki, drzwi, łóżka i cała reszta. Ponad 400 rzeczy jest wyrzeźbionych od nowa, pozostałe (kwiaty, jaja, wzory) mają prawdziwą grubość. Tak samo wyglądają w slocie, w ręce, na ziemi i w ramce.
