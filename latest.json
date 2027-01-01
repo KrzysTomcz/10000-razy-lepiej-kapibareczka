@@ -1,10 +1,11 @@
 {
-  "version": "8.3.1",
-  "sha256": "5d21633278763618d51e9f78cde0b0348b9b8f9282de3771ed17fd2be1d3858e",
-  "size": 21583876,
+  "version": "9.0.0",
+  "sha256": "613069fd42f2e907f6ccc20e726de7cb14c7d237dfa9fe55ed9e2ca51b033a6c",
+  "size": 34235327,
   "changes": [
-    "Napisy na przyciskach w kolorze drewna",
-    "Do wyboru: jasne drewno, wypalone, białe",
-    "Zmienisz to w zakładce Styl"
+    "16 gotowych zestawów wyglądu jednym klikiem",
+    "12 zestawów animacji, żywsze skrzynie i HUD",
+    "Miecz tnie na 6 sposobów, nowe paski bossów",
+    "Emotki pod klawiszem R: 16 ruchów"
   ]
 }

@@ -8,6 +8,15 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.0.0
+
+- **16 gotowych zestawów wyglądu**: Dolina kapibar, Zimowa bajka, Ogród sakury, Ognisty Nether, Podwodna rafa, Kapinauci, Neonowe miasto, Królewski zamek, Złota jesień, Halloween, Dolina dusz, Czarne złoto, Cukierkowy, Haker, Zorza polarna i Syrenka. Jeden klik zmienia wszystko: malowaną krainę, materiał okien (drewno, lód, laka, cegły, muszle, stal, neony, złoto), kolory, czcionkę, cząsteczki w świecie, animacje i strój kapibary. Menu moda, zakładka „Zestawy”.
+- **Własne zestawy**: ustaw wygląd po swojemu, zapisz go i wyślij kod znajomemu.
+- **12 zestawów animacji**: przejścia między oknami, zakładki, kliknięcia i ślad za myszką pasują do krainy (śnieg, ogień, woda, kosmos, kartki, wiatr…). Możesz je mieszać z każdym wyglądem.
+- **Żywsza gra**: przedmioty w skrzyniach wyskakują i rosną pod myszką, opisy wyskakują z kursora, miecz i narzędzia bujają się i tną na 6 sposobów, tytuły wpadają na ekran, HUD i lista graczy wjeżdżają, trafienia błyskają.
+- **Okna gry w jednym stylu**: paski bossów, tabela serwera z boku, opisy przedmiotów i ekran śmierci.
+- **Emotki** (klawisz R): 16 ruchów na kole emotek: machanie, tańce, gitara, salto, drzemka, kapibara i inne. Kapibara obok robi to samo. Widzisz je tylko Ty, serwer nic nie dostaje.
+
 ## Co nowego w 8.3.1
 
 - **Napisy pasują do przycisków**: zamiast białych są w kolorze jasnego drewna z ciemnym brzegiem, jak wycięte w desce. Na pomarańczowych przyciskach są ciemne, jak wypalone. Kolor zmienia się razem z motywem.
