@@ -8,6 +8,15 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.3.0
+
+- **Własna mapa**: mod rysuje teren, przez który przechodzisz, w malowanym stylu: korony drzew, głębia wody, piana przy brzegu, cienie gór. Klawisz **M** otwiera dużą mapę na starym papierze.
+- **Minimapa**: okrągła albo kwadratowa, w drewnianej ramce, ze stronami świata i koordynatami. Może obracać się razem z Tobą. Przesuniesz ją w „Edytuj HUD”.
+- **Waypointy na mapie**: kliknij dowolne miejsce, żeby dodać punkt. Zmienisz mu nazwę, kolor, ukryjesz go albo usuniesz. Czaszka pokazuje miejsce ostatniej śmierci.
+- **Świat, Nether i Kres** mają osobne mapy, a każdy serwer i świat zapisuje się osobno na Twoim komputerze.
+- **Uczciwie wobec serwera**: mapa pokazuje tylko powierzchnię, którą gra i tak dostała. Nie widać na niej graczy, mobów, jaskiń ani rud, i niczego nie wysyła. Niektóre serwery zabraniają każdej minimapy, więc sprawdź zasady swojego.
+- **Wyłączniki**: menu moda, zakładka „Mapa”. Minimapę i całą mapę wyłączysz osobno, można też zacząć mapę od nowa.
+
 ## Co nowego w 9.2.0
 
 - **Dolina kapibar to teraz gra**: masz własną malowaną wyspę. Siejesz, zbierasz plony, stawiasz domy i ozdoby, a kapibary wprowadzają się i chodzą po wyspie. Menu moda, zakładka „Dolina kapibar”.

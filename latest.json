@@ -1,11 +1,11 @@
 {
-  "version": "9.2.0",
-  "sha256": "c86231c270309b45bfa3433929a0cde539aa410ab03061124d93214d53cca461",
-  "size": 42959327,
+  "version": "9.3.0",
+  "sha256": "88eb2d5a759ffff78eeed1fdb9952cac8dced5277ffc772faa092b772d3980ca",
+  "size": 44139043,
   "changes": [
-    "Dolina kapibar jako gra: własna wyspa",
-    "Uprawy, domy, targ i zamówienia",
-    "Kapibary z imionami i nastrojem",
-    "Zadania za kopanie, chodzenie i walkę"
+    "Własna mapa pod klawiszem M",
+    "Minimapa okrągła i kwadratowa",
+    "Waypointy dodawane kliknięciem na mapie",
+    "Osobne mapy świata, Netheru i Kresu"
   ]
 }
