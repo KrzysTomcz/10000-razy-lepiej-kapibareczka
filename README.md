@@ -8,6 +8,15 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.1.0
+
+- **Wszystkie przedmioty 3D**: miecze, kilofy, łuki, kusze, wiadra, mikstury, sztabki, klejnoty, książki, płyty, łódki, wagoniki, drzwi, łóżka i cała reszta. Ponad 400 rzeczy jest wyrzeźbionych od nowa, pozostałe (kwiaty, jaja, wzory) mają prawdziwą grubość. Tak samo wyglądają w slocie, w ręce, na ziemi i w ramce.
+- **Kompas i zegar** mają prawdziwą tarczę 3D, a wskazówka nadal pokazuje kierunek i porę dnia.
+- **Zbroje 3D na postaci**: naramienniki, korona ze złota, rogi z netherytu, pióropusz na żelaznym hełmie, klamry, nakolanniki. Widać je u wszystkich graczy. Kolory skóry i wykończenia zbroi (trimy) działają.
+- **Trzymanie w ręce**: butelki stoją, wiadro wisi na uchwycie, a miecz widać w całości.
+- **Paczki tekstur i serwery**: jeśli serwer albo Twoja paczka ma własny wygląd przedmiotu, zostaje ich wygląd.
+- **Wyłączniki**: menu moda, „Tekstury 64×64”. Osobno wyłączysz przedmioty 3D, grubość całej reszty i zbroje na postaci (albo zostawisz tylko swoją).
+
 ## Co nowego w 9.0.0
 
 - **16 gotowych zestawów wyglądu**: Dolina kapibar, Zimowa bajka, Ogród sakury, Ognisty Nether, Podwodna rafa, Kapinauci, Neonowe miasto, Królewski zamek, Złota jesień, Halloween, Dolina dusz, Czarne złoto, Cukierkowy, Haker, Zorza polarna i Syrenka. Jeden klik zmienia wszystko: malowaną krainę, materiał okien (drewno, lód, laka, cegły, muszle, stal, neony, złoto), kolory, czcionkę, cząsteczki w świecie, animacje i strój kapibary. Menu moda, zakładka „Zestawy”.

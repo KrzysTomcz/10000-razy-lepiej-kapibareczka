@@ -1,11 +1,11 @@
 {
-  "version": "9.0.0",
-  "sha256": "613069fd42f2e907f6ccc20e726de7cb14c7d237dfa9fe55ed9e2ca51b033a6c",
-  "size": 34235327,
+  "version": "9.1.0",
+  "sha256": "6a52e07cc6dcddbee1b3add20697f5fe479a3e9de3402b2f33201781c4e93bae",
+  "size": 40735049,
   "changes": [
-    "16 gotowych zestawów wyglądu jednym klikiem",
-    "12 zestawów animacji, żywsze skrzynie i HUD",
-    "Miecz tnie na 6 sposobów, nowe paski bossów",
-    "Emotki pod klawiszem R: 16 ruchów"
+    "Wszystkie przedmioty w 3D",
+    "Zbroje 3D na postaci, też z trimami",
+    "Kompas i zegar z prawdziwą tarczą",
+    "Butelki, wiadra i miecze lepiej leżą w ręce"
   ]
 }
