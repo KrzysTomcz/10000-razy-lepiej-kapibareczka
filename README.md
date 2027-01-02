@@ -8,6 +8,10 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.6.1
+
+- **Karty HUD-u nie wchodzą już na siebie**: gdy brakuje dla nich miejsca przy jednej krawędzi (małe okno, duże GUI, minimapa Xaero w rogu), jedna karta przechodzi na drugą stronę ekranu. Karty ustawione ręcznie zostają na swoim miejscu.
+
 ## Co nowego w 9.6.0
 
 - **Cały mod po angielsku, jeśli chcesz**: menu moda, zakładka „Styl”, ustawienie „Język / Language”. Możesz wybrać polski, angielski albo „Jak w grze”, wtedy mod sam dopasuje się do języka Minecrafta. Po aktualizacji zostaje polski.

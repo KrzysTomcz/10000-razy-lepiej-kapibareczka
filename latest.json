@@ -1,10 +1,9 @@
 {
-  "version": "9.6.0",
-  "sha256": "d9275c14edf326a9d37de793e89b944026cf628be47f0050582b11a62c55b50f",
-  "size": 46136615,
+  "version": "9.6.1",
+  "sha256": "5273f3b12ffff0e431b073fdf4538773f6ee772373d71d2626d8dbc89c3231e9",
+  "size": 46239845,
   "changes": [
-    "Menu i cały mod po angielsku, jeśli chcesz",
-    "Przełącznik języka na zakładce Styl",
-    "Szukanie działa po polsku i po angielsku"
+    "Karty HUD-u nie wchodzą już na siebie w małym oknie",
+    "Obok minimapy Xaero wszystko ma swoje miejsce"
   ]
 }
