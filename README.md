@@ -8,6 +8,11 @@ Mod na Minecraft 1.20 - 1.21.11 i 26.1 - 26.4.1 (Fabric). Jeden plik na wszystki
 2. Wrzuć go do folderu `mods` razem z Fabric API dla swojej wersji gry. Starą wersję moda usuń.
 3. Następne wersje pobiera sam mod: w grze pojawi się okienko z przyciskiem **Aktualizuj**.
 
+## Co nowego w 9.6.0
+
+- **Cały mod po angielsku, jeśli chcesz**: menu moda, zakładka „Styl”, ustawienie „Język / Language”. Możesz wybrać polski, angielski albo „Jak w grze”, wtedy mod sam dopasuje się do języka Minecrafta. Po aktualizacji zostaje polski.
+- **Szukanie działa w obu językach**: wpisz „mapa” albo „map”, trafisz w to samo miejsce.
+
 ## Co nowego w 9.5.0
 
 - **22 nowe akcesoria w skrzynkach** (razem 41): skrzydła motyla, plecak odrzutowy, aureola, hełm wikinga, kapelusz pirata i czarodzieja, pluszak w plecaku, złoty medal, okulary serduszka i inne. Kapibara ma 4 nowe wyglądy (różowa, kakaowa, panda, kosmiczna) i 4 rzeczy na głowę (kokardka, kaczuszka, czapka zimowa, kapelusz maga).

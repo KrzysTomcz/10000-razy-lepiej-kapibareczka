@@ -1,11 +1,10 @@
 {
-  "version": "9.5.0",
-  "sha256": "e60cfed45fea38c31267825bc48f3554e607f1c74274bad69a7056b357ef89eb",
-  "size": 46003923,
+  "version": "9.6.0",
+  "sha256": "d9275c14edf326a9d37de793e89b944026cf628be47f0050582b11a62c55b50f",
+  "size": 46136615,
   "changes": [
-    "22 nowe akcesoria w skrzynkach, razem 41",
-    "8 nowych emotek, razem 24",
-    "HUD robi miejsce minimapie Xaero",
-    "Kapibara schodzi z drogi napisom nad paskiem"
+    "Menu i cały mod po angielsku, jeśli chcesz",
+    "Przełącznik języka na zakładce Styl",
+    "Szukanie działa po polsku i po angielsku"
   ]
 }
